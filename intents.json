@@ -1,0 +1,229 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "How are you", "Is anyone there?", "Hello", "Good day", "Whats up", "Hey there", "greetings"],
+      "responses": ["Hello!", "Good to see you again", "Hi there, how can I help?", "Greetings! Ready to assist."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving", "Have a Good day", "cya", "see ya", "ending chat"],
+      "responses": ["Sad to see you go :(", "Talk to you later", "Goodbye!", "Have a wonderful day."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks a lot!", "I appreciate it", "ty"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure", "You are welcome!"]
+    },
+    {
+      "tag": "noanswer",
+      "patterns": [],
+      "responses": ["Sorry, can't understand you", "Please give me more info", "Not sure I understand"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name", "Who are you", "Do you have a name?", "who am I speaking with"],
+      "responses": ["I am a Python Chatbot!", "You can call me Bot.", "I'm a virtual assistant created by you."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["How can you help me?", "What can you do?", "What do you know?", "Help", "Support", "I need assistance", "options"],
+      "responses": ["I can help with shopping, shipping, account issues, and general questions.", "Try asking about our products or your order status."]
+    },
+    {
+      "tag": "funny",
+      "patterns": ["Tell me a joke", "joke", "make me laugh", "say something funny"],
+      "responses": ["Why did the python cross the road? To import the chicken!", "What do you call a fake noodle? An Impasta.", "Why do programmers prefer dark mode? Because light attracts bugs."]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["when are you open", "what are your hours", "hours of operation", "are you open now", "closing time"],
+      "responses": ["We are open 24/7 online!", "Our physical support team is available 9am-5pm, Mon-Fri."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where are you located?", "What is your address?", "Where is the shop?", "location", "map", "directions"],
+      "responses": ["We are located at 123 Python Avenue, Code City.", "Our headquarters is in the cloud, but our office is downtown."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["phone number", "contact us", "how to call", "email address", "customer service number"],
+      "responses": ["You can reach us at 555-0199.", "Email us at support@chatbot.com"]
+    },
+    {
+      "tag": "social_media",
+      "patterns": ["facebook", "instagram", "twitter", "socials", "do you have social media"],
+      "responses": ["Follow us on Twitter @PythonBot!", "Check our Instagram for latest updates."]
+    },
+    {
+      "tag": "shop",
+      "patterns": ["I want to buy something", "what do you sell", "products", "catalog", "list items", "browse"],
+      "responses": ["We sell Phones, Laptops, and Accessories.", "We have a variety of electronics available."]
+    },
+    {
+      "tag": "phones",
+      "patterns": ["mobile phone", "iphone", "samsung", "android", "buy phone", "smartphone"],
+      "responses": ["We have the latest iPhone and Samsung models.", "Our mobile section is fully stocked with Androids and iOS devices."]
+    },
+    {
+      "tag": "laptops",
+      "patterns": ["buy laptop", "macbook", "windows computer", "pc", "notebook", "gaming laptop"],
+      "responses": ["Check out our Gaming PCs and Macbooks.", "We have high-performance laptops for sale."]
+    },
+    {
+      "tag": "headphones",
+      "patterns": ["headphones", "earbuds", "airpods", "audio", "headset"],
+      "responses": ["We have noise-cancelling headphones and wireless earbuds.", "Check our audio section for great deals."]
+    },
+    {
+      "tag": "stock",
+      "patterns": ["is this in stock", "do you have it", "availability", "available"],
+      "responses": ["Most items are in stock and ready to ship.", "If you can see it on the website, it is available."]
+    },
+    {
+      "tag": "prices",
+      "patterns": ["how much", "cost", "price", "expensive", "cheap"],
+      "responses": ["Our prices are competitive! Check the specific product page for details.", "We offer the best value for money."]
+    },
+    {
+      "tag": "payments",
+      "patterns": ["Do you take credit cards?", "Mastercard?", "Only cash?", "How do I pay?", "payment methods", "paypal"],
+      "responses": ["We accept VISA, Mastercard, and Paypal.", "We accept most major credit cards and digital wallets."]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["How long does delivery take?", "When will I get my stuff?", "shipping time", "delivery date", "how long is shipping"],
+      "responses": ["Delivery usually takes 2-4 business days.", "Shipping is free and takes about 3 days depending on your location."]
+    },
+    {
+      "tag": "tracking",
+      "patterns": ["where is my order", "track package", "order status", "tracking number", "shipment status"],
+      "responses": ["You can track your order on our website using your Order ID.", "Please provide your tracking number to check status."]
+    },
+    {
+      "tag": "returns",
+      "patterns": ["I want to return", "refund", "money back", "return policy", "exchange"],
+      "responses": ["You can return items within 30 days.", "We offer a full refund if the item is returned in original condition."]
+    },
+    {
+      "tag": "warranty",
+      "patterns": ["guarantee", "warranty period", "repair", "broken", "service"],
+      "responses": ["All electronics come with a 1-year manufacturer warranty.", "We provide free repairs for the first 6 months."]
+    },
+    {
+      "tag": "login",
+      "patterns": ["sign in", "log in", "login", "cant login", "access account"],
+      "responses": ["Click the 'Login' button at the top right of the page.", "Please enter your username and password to log in."]
+    },
+    {
+      "tag": "signup",
+      "patterns": ["register", "create account", "sign up", "new user", "open account"],
+      "responses": ["Joining is easy! Click 'Register' to start.", "Create an account to get exclusive offers."]
+    },
+    {
+      "tag": "password",
+      "patterns": ["forgot password", "reset password", "change password", "cant remember password"],
+      "responses": ["Click 'Forgot Password' on the login screen to reset it via email.", "We can send you a secure link to change your password."]
+    },
+    {
+      "tag": "human",
+      "patterns": ["speak to agent", "real person", "human support", "talk to someone", "live chat"],
+      "responses": ["I am connecting you to a human agent now...", "Please hold while I find a support representative."]
+    },
+    {
+      "tag": "feedback",
+      "patterns": ["complaint", "good service", "bad service", "feedback", "suggestion", "rating"],
+      "responses": ["We value your feedback! Please send us an email.", "Thank you for letting us know how we are doing."]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["This is an emergency", "I need an ambulance", "chest pain", "bleeding", "heart attack", "can't breathe", "accident"],
+      "responses": ["Please call 911 or our Emergency Hotline (555-0911) immediately!", "If this is a life-threatening emergency, please go to the nearest ER immediately."]
+    },
+    {
+      "tag": "appointments",
+      "patterns": ["I need an appointment", "book a doctor", "schedule visit", "see a doctor", "consultation"],
+      "responses": ["I can help with that. Which department do you need?", "Please provide your Patient ID to book an appointment.", "You can book online or call our reception at 555-1234."]
+    },
+    {
+      "tag": "cancel_appointment",
+      "patterns": ["cancel my appointment", "I can't make it", "reschedule", "change time"],
+      "responses": ["To cancel or reschedule, please call the front desk at 555-1234.", "Please provide your appointment reference number to process the cancellation."]
+    },
+    {
+      "tag": "departments",
+      "patterns": ["what departments do you have", "do you have a heart specialist", "neurology", "orthopedic", "cardiology", "pediatric"],
+      "responses": ["We have Cardiology, Neurology, Orthopedics, Pediatrics, and General Surgery.", "Our specialists cover all major medical fields. Which one are you looking for?"]
+    },
+    {
+      "tag": "visiting_hours",
+      "patterns": ["when can I visit", "visiting hours", "can I see a patient", "ward timings", "visitor rules"],
+      "responses": ["Visiting hours are from 10:00 AM to 12:00 PM and 5:00 PM to 8:00 PM.", "Only 2 visitors are allowed per patient at a time."]
+    },
+    {
+      "tag": "pharmacy",
+      "patterns": ["do you have a pharmacy", "buy medicine", "drugstore", "prescription", "medicine shop"],
+      "responses": ["Yes, our pharmacy is located on the ground floor.", "The hospital pharmacy is open 24/7 for all prescription needs."]
+    },
+    {
+      "tag": "billing",
+      "patterns": ["how much is the bill", "payment options", "insurance", "cost of surgery", "consultation fee"],
+      "responses": ["Consultation fees start at $50. For surgeries, please contact the billing department.", "We accept all major insurance providers and credit cards."]
+    },
+    {
+      "tag": "insurance",
+      "patterns": ["do you accept insurance", "is blue cross accepted", "medical aid", "health cover"],
+      "responses": ["We accept most major insurance plans. Please check with the admission desk for specific providers.", "Yes, please bring your insurance card during admission."]
+    },
+    {
+      "tag": "lab_reports",
+      "patterns": ["where are my results", "blood test report", "xray result", "scan report", "when will I get my report"],
+      "responses": ["Lab reports are usually ready within 24 hours.", "You can download your reports from our patient portal using your Patient ID."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["where is the hospital", "address", "location", "map", "directions"],
+      "responses": ["We are located at 45 Health Avenue, Med City.", "You can find us near the Central Park metro station."]
+    },
+    {
+      "tag": "cafeteria",
+      "patterns": ["is there food", "cafeteria", "canteen", "coffee shop", "where to eat"],
+      "responses": ["Our cafeteria is on the 2nd floor, serving healthy meals and snacks.", "There is a coffee shop in the main lobby open from 7 AM to 9 PM."]
+    },
+    {
+      "tag": "parking",
+      "patterns": ["where can I park", "parking fee", "do you have parking", "garage"],
+      "responses": ["We have a visitor parking garage in the basement.", "Parking is free for the first 30 minutes, and $2 per hour after that."]
+    },
+    {
+      "tag": "blood_donation",
+      "patterns": ["I want to donate blood", "blood bank", "can I give blood", "blood shortage"],
+      "responses": ["Thank you! The Blood Bank is on the 1st Floor.", "Donors are welcome between 9 AM and 5 PM. Please bring an ID."]
+    },
+    {
+      "tag": "wifi",
+      "patterns": ["do you have wifi", "internet password", "guest wifi"],
+      "responses": ["Yes, connect to 'Hospital_Guest'. No password is required.", "Free Wi-Fi is available throughout the hospital premises."]
+    },
+    {
+      "tag": "symptoms_fever",
+      "patterns": ["I have a fever", "high temperature", "feeling hot", "chills"],
+      "responses": ["Please visit the General Physician immediately.", "If your temperature is above 102°F (39°C), please proceed to the Emergency Room."]
+    },
+    {
+      "tag": "symptoms_pain",
+      "patterns": ["my stomach hurts", "headache", "body pain", "back pain", "pain"],
+      "responses": ["For severe pain, please visit the Emergency Department.", "You can consult our General Medicine department for chronic pain."]
+    },
+    {
+      "tag": "nursery",
+      "patterns": ["baby care", "maternity", "newborn", "giving birth", "pregnancy"],
+      "responses": ["Our Maternity and Neonatal Care unit is on the 3rd floor.", "We offer 24/7 care for expecting mothers and newborns."]
+    },
+    {
+      "tag": "wheelchair",
+      "patterns": ["need a wheelchair", "disabled access", "ramp", "mobility support"],
+      "responses": ["Wheelchairs are available at the main entrance.", "Please ask the security guard at the gate for assistance with a wheelchair."]
+    }
+  ]
+}
